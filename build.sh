@@ -9,7 +9,7 @@ version=$(cat "$path/version")
 # Set Scripts as Executables
 chmod +x "$path"/Scripts/Posix/*.sh
 
-# Build into Seperate Folder with Batch, Gapps, Extracted, Scripts, and Debloat.txt Included
+# Build into Separate Folder with Batch, Gapps, Extracted, Scripts, and Debloat.txt Included
 python3 -m nuitka ./Fire-Tools/main.py --output-filename=fire-tools --mode=standalone --enable-plugin=tk-inter \
 --product-name="$name" --product-version="$version" --copyright="$author" --file-description="$name" \
 --include-data-dir="$path/Batch"=./Batch \
